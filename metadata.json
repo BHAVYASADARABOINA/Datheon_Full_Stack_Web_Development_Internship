@@ -1,0 +1,6 @@
+{
+  "name": "ShopSphere",
+  "description": "A modern, responsive e-commerce storefront featuring live FakeStoreAPI product catalogs, persistent shopping cart, real-time tax and shipping calculations, and simulated order checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
